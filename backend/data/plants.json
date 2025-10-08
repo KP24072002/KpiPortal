@@ -1,0 +1,65 @@
+[
+  {
+    "id": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "ice cream",
+    "code": null,
+    "location": null,
+    "createdAt": "2025-08-31T17:32:01.954Z"
+  },
+  {
+    "id": "plant_24c37044-9e72-4e63-a47f-d3527693272d",
+    "name": "cheese",
+    "code": null,
+    "location": "palanpur",
+    "createdAt": "2025-09-01T02:34:46.738Z"
+  },
+  {
+    "id": "plant_a0ee90ea-b60b-4a53-b69e-1eccf049a3d6",
+    "name": "ghee",
+    "code": null,
+    "location": null,
+    "createdAt": "2025-09-01T02:59:26.376Z"
+  },
+  {
+    "id": "plant_7fa8f2d7-ae2d-4f13-8a89-b16f5e66efc9",
+    "name": "whey powder",
+    "code": null,
+    "location": "palanpur",
+    "createdAt": "2025-09-01T06:17:33.276Z"
+  },
+  {
+    "id": "plant_40569a0e-4e82-4577-935d-37fa126c544b",
+    "name": "uht",
+    "code": null,
+    "location": "palanpur",
+    "createdAt": "2025-09-01T06:38:43.137Z"
+  },
+  {
+    "id": "plant_f4280607-2fe3-44d3-9aa9-ef6b44b36102",
+    "name": "Plant C",
+    "code": null,
+    "location": "Faridabad",
+    "createdAt": "2025-09-04T09:30:43.359Z"
+  },
+  {
+    "id": "plant_ef0cc27c-a7ae-44e4-bd93-db0fb48d4dcb",
+    "name": "asdf",
+    "code": "asd",
+    "location": "asdf",
+    "createdAt": "2025-09-08T09:23:29.427Z"
+  },
+  {
+    "id": "plant_fbdd568b-d99a-4039-a997-372d5df41bee",
+    "name": "paneer plant",
+    "code": null,
+    "location": "palanpur",
+    "createdAt": "2025-09-08T09:28:21.028Z"
+  },
+  {
+    "id": "plant_9ba6c430-03a1-460e-a62b-9dff38a4dd1c",
+    "name": "ice cream -2",
+    "code": null,
+    "location": "paalanpur",
+    "createdAt": "2025-09-13T05:31:29.338Z"
+  }
+]

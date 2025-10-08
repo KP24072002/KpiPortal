@@ -1,0 +1,774 @@
+[
+  {
+    "id": "kpi_d3c3e6f2-aea7-4a44-b787-13c7a1e5248a",
+    "plantId": "plant_7fa8f2d7-ae2d-4f13-8a89-b16f5e66efc9",
+    "name": "powder wastage",
+    "description": "less 2.5",
+    "owner": "abhilash",
+    "createdAt": "2025-09-01T06:18:02.273Z",
+    "dataFile": "data\\uploads\\kpi_d3c3e6f2-aea7-4a44-b787-13c7a1e5248a.json"
+  },
+  {
+    "id": "kpi_f4433019-fc40-42a8-8fec-82050692bdb1",
+    "plantId": "plant_40569a0e-4e82-4577-935d-37fa126c544b",
+    "name": "powder wastage 2",
+    "description": "loss les25",
+    "owner": "kp",
+    "createdAt": "2025-09-01T06:39:06.741Z",
+    "dataFile": "data\\uploads\\kpi_f4433019-fc40-42a8-8fec-82050692bdb1.json",
+    "attributes": [
+      {
+        "id": "attr_a5e54bf0-e6d7-4661-9da6-eae73c267b33",
+        "name": "freezer breakdown",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": "kpi_4b64e1d4-f7a5-4463-afca-44ebd42cc1bc",
+    "plantId": "plant_fbdd568b-d99a-4039-a997-372d5df41bee",
+    "name": "milk checking",
+    "description": "fat inscrease",
+    "owner": "khush",
+    "createdAt": "2025-09-08T09:28:55.279Z",
+    "dataFile": "data\\uploads\\kpi_4b64e1d4-f7a5-4463-afca-44ebd42cc1bc.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": []
+  },
+  {
+    "id": "kpi_5ff8828f-5a2c-4f39-90a8-f52f4d7a8986",
+    "plantId": "plant_9ba6c430-03a1-460e-a62b-9dff38a4dd1c",
+    "name": "kpi1",
+    "description": "candy machine process",
+    "owner": "paresh",
+    "action": "increase",
+    "presentValue": 28,
+    "targetValue": 29,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "klph",
+    "deadline": "2025-09-30",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-13T05:33:14.814Z",
+    "dataFile": "data\\uploads\\kpi_5ff8828f-5a2c-4f39-90a8-f52f4d7a8986.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": []
+  },
+  {
+    "id": "kpi_d5737f9f-53b5-4234-a9ea-d2c4ad9cb291",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-1",
+    "description": "Candy machine",
+    "owner": "kamlesh",
+    "action": "increase",
+    "presentValue": 11200,
+    "targetValue": 11800,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "pieces/hr",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-16T05:27:50.586Z",
+    "dataFile": "data\\uploads\\kpi_d5737f9f-53b5-4234-a9ea-d2c4ad9cb291.json",
+    "breakdownCount": 0,
+    "attributes": [
+      {
+        "id": "attr_911747ef-77cb-4db5-bfd9-75cc47f0e7b4",
+        "name": "Wrapping m/c problem",
+        "count": 7
+      },
+      {
+        "id": "attr_76f2c4c7-4e03-4a1b-9542-69f938eb54d8",
+        "name": "Continues freezer break down",
+        "count": 4
+      },
+      {
+        "id": "attr_cd92f7fa-835a-4e9c-8389-0ced0c544e45",
+        "name": "m/c operator not availabel 7 am",
+        "count": 2
+      },
+      {
+        "id": "attr_8c1e1350-2c32-46c7-bcea-21a0251d8434",
+        "name": "Contract man power",
+        "count": 4
+      },
+      {
+        "id": "attr_3af180d7-8bbd-4e3b-a3bc-94785653df5c",
+        "name": "Brine temp. problem",
+        "count": 9
+      },
+      {
+        "id": "attr_183060ad-fff6-4ad5-97e5-aef6dc0f31e5",
+        "name": "Printing m/c problem",
+        "count": 4
+      },
+      {
+        "id": "attr_bea4ecaa-cc44-4a89-9c74-5e11fbf14e99",
+        "name": "variety change",
+        "count": 4
+      },
+      {
+        "id": "attr_c691ab8d-edcd-4dbc-a230-de57f6ec5659",
+        "name": "Hot brine system",
+        "count": 1
+      },
+      {
+        "id": "attr_1ea931dc-f241-4b26-84ed-74ae82f8d089",
+        "name": "Chocolate transferring",
+        "count": 3
+      },
+      {
+        "id": "attr_136ccdf7-4a90-431c-95d7-b5e9253c6d42",
+        "name": "Mould movement",
+        "count": 1
+      },
+      {
+        "id": "attr_034f8784-c7f8-42f6-9e33-54a3a204672f",
+        "name": "chain problem & cacl2 dissolve",
+        "count": 1
+      },
+      {
+        "id": "attr_875c11cb-0f85-4823-a500-e6f6cfa7e0a8",
+        "name": "fruit freeder chain broken",
+        "count": 1
+      },
+      {
+        "id": "attr_81323b78-e9ef-4c64-bdcb-20d9606d8575",
+        "name": "chilled water PTD problem",
+        "count": 1
+      },
+      {
+        "id": "attr_d89b200b-9398-430a-abe0-f89c9c80ded2",
+        "name": "Pick up problem",
+        "count": 6
+      }
+    ],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_a024ee13-43ce-4c3e-9ebd-175429307ac7",
+        "name": "Kpi-1",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-06-01",
+          "dateTo": "2025-07-31",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-16T05:34:18.479Z",
+        "updatedAt": "2025-09-22T10:44:40.029Z"
+      }
+    ],
+    "category": "Throughput",
+    "targetRevisions": [
+      {
+        "id": "rev_34b2d475-4dc7-4a4e-b33b-e11832888fab",
+        "targetValue": 10800,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2022-10-01",
+        "createdAt": "2025-09-18T08:57:57.572Z"
+      },
+      {
+        "id": "rev_749eb5f9-e8cb-44d8-8da1-a3606ebf42d7",
+        "targetValue": 11200,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-01-01",
+        "createdAt": "2025-09-18T08:58:30.499Z"
+      },
+      {
+        "id": "rev_78bd5b36-9401-455b-97a6-6be5cb5eee36",
+        "targetValue": 11450,
+        "revisionDate": "2024-01-07",
+        "createdAt": "2025-09-16T10:11:47.472Z"
+      },
+      {
+        "id": "rev_02607b45-23b6-4fe5-b916-1ad5188ec841",
+        "targetValue": 11800,
+        "revisionDate": "2025-01-21",
+        "createdAt": "2025-09-16T10:12:28.915Z"
+      },
+      {
+        "id": "rev_a8f60d40-254d-4ae5-8119-ddaf819e8335",
+        "targetValue": 12000,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2025-10-11",
+        "createdAt": "2025-09-22T10:50:07.381Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_535b64da-2599-44eb-9d00-e5b74a0ae185",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "kpi-2",
+    "description": "Cup filling m/c -2 pieces/hr",
+    "owner": "ic-2",
+    "action": "increase",
+    "presentValue": 5300,
+    "targetValue": 5400,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "pieces/hr",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T07:33:22.362Z",
+    "dataFile": "data\\uploads\\kpi_535b64da-2599-44eb-9d00-e5b74a0ae185.json",
+    "breakdownCount": 0,
+    "attributes": [
+      {
+        "id": "attr_9c162377-7699-443e-9323-5794ddb03517",
+        "name": "chilled water PTD problem",
+        "count": 0
+      },
+      {
+        "id": "attr_48bed43e-ed16-4e5e-9ada-a0ede4d1e2ee",
+        "name": "chilled water PTD problem",
+        "count": 0
+      }
+    ],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_c535edd4-c113-4d9f-9b07-665c585bf61b",
+        "name": "Kpi-2",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T07:39:13.635Z",
+        "updatedAt": "2025-09-18T07:39:13.635Z"
+      }
+    ],
+    "category": "Throughput",
+    "targetRevisions": [
+      {
+        "id": "rev_5f0d7868-1015-4f34-ba2a-18d2be562cc7",
+        "targetValue": 5300,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2022-10-01",
+        "createdAt": "2025-09-18T09:00:18.279Z"
+      },
+      {
+        "id": "rev_52319b9c-a1a2-4410-be96-ad2692b78859",
+        "targetValue": 5350,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-04-02",
+        "createdAt": "2025-09-18T09:00:50.675Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_790ccd1f-4ec5-463b-acc5-afbcfe8b0910",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-3",
+    "description": "Tricone cone filling M/C-1",
+    "owner": "ic-3",
+    "action": "increase",
+    "presentValue": 5350,
+    "targetValue": 5400,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "pieces/hr",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T07:38:16.577Z",
+    "dataFile": "data\\uploads\\kpi_790ccd1f-4ec5-463b-acc5-afbcfe8b0910.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_9d74c1d6-13ef-454c-8605-5b2e3ac67fb2",
+        "name": "kpi-3",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T09:26:00.960Z",
+        "updatedAt": "2025-09-18T09:26:00.960Z"
+      }
+    ],
+    "category": "Throughput",
+    "targetRevisions": [
+      {
+        "id": "rev_ce0816bb-e900-41be-9cd9-a67bd7545754",
+        "targetValue": 5200,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2022-10-01",
+        "createdAt": "2025-09-18T09:01:43.427Z"
+      },
+      {
+        "id": "rev_7ea50bc4-cac5-428b-9036-ed3e3a8e1997",
+        "targetValue": 5400,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-04-01",
+        "createdAt": "2025-09-18T09:02:04.187Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_847b7839-2331-40a6-a96a-40a1fa954dcf",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-4",
+    "description": "Tricone cone filling M/C-2",
+    "owner": "ic-4",
+    "action": "increase",
+    "presentValue": 5250,
+    "targetValue": 5300,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "ice cream",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T07:40:42.295Z",
+    "dataFile": "data\\uploads\\kpi_847b7839-2331-40a6-a96a-40a1fa954dcf.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_56aeeeaf-6bd9-4570-b56f-d54b7c0254a7",
+        "name": "kpi-4",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T09:26:34.524Z",
+        "updatedAt": "2025-09-18T09:26:34.524Z"
+      }
+    ],
+    "category": "Throughput",
+    "targetRevisions": [
+      {
+        "id": "rev_00ec3c42-21ec-4f79-80db-a7f99f0c88a8",
+        "targetValue": 5200,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2022-10-01",
+        "createdAt": "2025-09-18T09:03:02.475Z"
+      },
+      {
+        "id": "rev_ecdbd9a2-0de4-4236-8f6d-1a7ea3fa4564",
+        "targetValue": 5250,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-04-01",
+        "createdAt": "2025-09-18T09:03:24.305Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_71913a6e-9d84-4826-a6aa-3d780a669757",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-5",
+    "description": "Cup filling m/c -1",
+    "owner": "ic-5",
+    "action": "increase",
+    "presentValue": 9000,
+    "targetValue": 9500,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "pieces/hr",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T07:42:01.985Z",
+    "dataFile": "data\\uploads\\kpi_71913a6e-9d84-4826-a6aa-3d780a669757.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_be6c1b4e-3082-4369-bfab-7c6f3d9d859d",
+        "name": "kpi-5",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T09:27:07.685Z",
+        "updatedAt": "2025-09-18T09:27:07.685Z"
+      }
+    ],
+    "category": "Throughput",
+    "targetRevisions": [
+      {
+        "id": "rev_fcfe1f4b-8c62-4b78-9b18-3879caff8777",
+        "targetValue": 9500,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-01-09",
+        "createdAt": "2025-09-18T09:15:50.275Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_aee59314-cbb1-4b7d-aaf9-7a6230f69d70",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-6",
+    "description": "Tricone cone filling M/C-3",
+    "owner": "ic-6",
+    "action": "increase",
+    "presentValue": 9000,
+    "targetValue": 9500,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "pieces/hr",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T07:43:32.944Z",
+    "dataFile": "data\\uploads\\kpi_aee59314-cbb1-4b7d-aaf9-7a6230f69d70.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_ab6c17e6-e068-47a4-a1ab-9b7d3ca03e09",
+        "name": "kpi-6",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T09:31:02.585Z",
+        "updatedAt": "2025-09-18T09:31:02.585Z"
+      }
+    ],
+    "category": "Throughput",
+    "targetRevisions": [
+      {
+        "id": "rev_c6935e85-570a-4147-9b61-465df0b30e5b",
+        "targetValue": 9500,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-01-07",
+        "createdAt": "2025-09-18T09:17:23.435Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_90d303c9-1f98-441a-8cc0-6f34bc2577e3",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-7",
+    "description": "Raw Water consumption lit/Day",
+    "owner": "ic-7",
+    "action": "decrease",
+    "presentValue": 35000,
+    "targetValue": 30000,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "lit",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T07:48:24.894Z",
+    "dataFile": "data\\uploads\\kpi_90d303c9-1f98-441a-8cc0-6f34bc2577e3.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [],
+    "category": "Throughput"
+  },
+  {
+    "id": "kpi_acb17e08-ddc3-461f-afdb-ca33df149f40",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-8",
+    "description": "Decrease Soft Water consumption lit/Day",
+    "owner": "ic-8",
+    "action": "decrease",
+    "presentValue": 22000,
+    "targetValue": 18000,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "lit",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T07:49:55.617Z",
+    "dataFile": "data\\uploads\\kpi_acb17e08-ddc3-461f-afdb-ca33df149f40.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [],
+    "category": "COST"
+  },
+  {
+    "id": "kpi_51aaba8d-1319-427f-a70b-287b5f6a6082",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-9",
+    "description": "Candy laminate wastage",
+    "owner": "ic-9",
+    "action": "decrease",
+    "presentValue": 3.2,
+    "targetValue": 3,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "kgs",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T08:47:35.233Z",
+    "dataFile": "data\\uploads\\kpi_51aaba8d-1319-427f-a70b-287b5f6a6082.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_310245b9-7fd8-4540-ac8a-7f158b20b06c",
+        "name": "kpi-9",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T09:35:54.347Z",
+        "updatedAt": "2025-09-18T09:35:54.347Z"
+      }
+    ],
+    "category": "COST",
+    "targetRevisions": [
+      {
+        "id": "rev_ff180fe1-12e4-4ed7-b747-c59cb7e95c2f",
+        "targetValue": 3,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-01-02",
+        "createdAt": "2025-09-18T09:18:23.356Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_6f880d67-f2d1-4d60-a53f-ab8218b8ec90",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "kpi-10",
+    "description": "cup m/c -2 nos. of cup wastage",
+    "owner": "ic-10",
+    "action": "decrease",
+    "presentValue": 15,
+    "targetValue": 12,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "Nos",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T08:49:05.746Z",
+    "dataFile": "data\\uploads\\kpi_6f880d67-f2d1-4d60-a53f-ab8218b8ec90.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_3e56cfd2-05d6-4715-b818-8993741681b4",
+        "name": "kpi-10",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T09:36:22.300Z",
+        "updatedAt": "2025-09-18T09:36:22.300Z"
+      }
+    ],
+    "category": "COST",
+    "targetRevisions": [
+      {
+        "id": "rev_60a4fa8e-1a91-40b0-a2f7-37b12ebbb96f",
+        "targetValue": 12,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-01-01",
+        "createdAt": "2025-09-18T09:20:17.278Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_7c056a69-b2a3-409b-976c-ff4e26a9db4f",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "kpi-11",
+    "description": "Tri cone m/c -1 nos. of Tri cone wastage",
+    "owner": "ic11",
+    "action": "decrease",
+    "presentValue": 20,
+    "targetValue": 15,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "Nos",
+    "deadline": "2026-06-01",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T08:49:58.916Z",
+    "dataFile": "data\\uploads\\kpi_7c056a69-b2a3-409b-976c-ff4e26a9db4f.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_bb91b969-2ed8-4758-9250-eece65bac3fc",
+        "name": "kpi-11",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T09:37:30.706Z",
+        "updatedAt": "2025-09-18T09:37:30.706Z"
+      }
+    ],
+    "category": "COST",
+    "targetRevisions": [
+      {
+        "id": "rev_d61b0316-90e7-4f7c-9371-6bac2552ec42",
+        "targetValue": 15,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-01-01",
+        "createdAt": "2025-09-18T09:20:49.742Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_5348505e-dd17-44e5-b354-5d8aa79d9ba2",
+    "plantId": "plant_312d2365-3504-4e5d-a45e-c9f5b04439bc",
+    "name": "Kpi-12",
+    "description": "Tri cone m/c -2 nos. of Tri cone wastage",
+    "owner": "ic-12",
+    "action": "decrease",
+    "presentValue": 20,
+    "targetValue": 15,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "Nos",
+    "deadline": "2026-06-18",
+    "targetRevisionDate": null,
+    "createdAt": "2025-09-18T08:50:50.527Z",
+    "dataFile": "data\\uploads\\kpi_5348505e-dd17-44e5-b354-5d8aa79d9ba2.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [
+      {
+        "id": "chart_f526bf19-9a02-40ec-a9e9-483bcae29aa5",
+        "name": "kpi-12",
+        "config": {
+          "chartType": "line",
+          "xHeader": "Date  ",
+          "yHeaders": [
+            "Kpi Value"
+          ],
+          "dateFrom": "2025-07-01",
+          "dateTo": "2025-09-01",
+          "overlayLineOnBar": true
+        },
+        "createdAt": "2025-09-18T09:38:07.924Z",
+        "updatedAt": "2025-09-18T09:38:07.924Z"
+      }
+    ],
+    "category": "COST",
+    "targetRevisions": [
+      {
+        "id": "rev_4bc5fc3c-21e7-42fc-af4c-6b2a16b65016",
+        "targetValue": 15,
+        "targetLowerValue": null,
+        "targetUpperValue": null,
+        "revisionDate": "2023-01-01",
+        "createdAt": "2025-09-18T09:21:37.435Z"
+      }
+    ]
+  },
+  {
+    "id": "kpi_e36d2495-b835-4c29-bb5d-8d38d55908fb",
+    "plantId": "plant_75efc572-dd4d-463a-a1f3-caf30d85f7f9",
+    "name": "hht",
+    "description": "hhtht",
+    "owner": "",
+    "action": "increase",
+    "presentValue": 28282,
+    "targetValue": 278278,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "dahi51",
+    "deadline": "2025-09-23",
+    "targetRevisionDate": null,
+    "category": "COST",
+    "createdAt": "2025-09-22T07:25:53.348Z",
+    "dataFile": "data\\uploads\\kpi_e36d2495-b835-4c29-bb5d-8d38d55908fb.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [],
+    "targetRevisions": []
+  },
+  {
+    "id": "kpi_7732cff8-6d94-4445-a140-009d006c3501",
+    "plantId": "plant_a0ee90ea-b60b-4a53-b69e-1eccf049a3d6",
+    "name": "To Decrease Fat Loss from 1.3% to 1.2% by 31/03/2026",
+    "description": "",
+    "owner": "dipakrbhatol@banasdairy.coop",
+    "action": "decrease",
+    "presentValue": 1.3,
+    "targetValue": 1.2,
+    "targetLowerValue": null,
+    "targetUpperValue": null,
+    "unit": "ghee",
+    "deadline": "2026-03-31",
+    "targetRevisionDate": "2026-03-31",
+    "createdAt": "2025-09-22T10:53:07.182Z",
+    "dataFile": "data\\uploads\\kpi_7732cff8-6d94-4445-a140-009d006c3501.json",
+    "breakdownCount": 0,
+    "attributes": [],
+    "actions": [],
+    "charts": [],
+    "category": "COST"
+  }
+]

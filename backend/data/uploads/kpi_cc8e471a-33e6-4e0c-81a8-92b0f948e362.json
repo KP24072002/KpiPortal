@@ -1,0 +1,29 @@
+{
+  "kpiId": "kpi_cc8e471a-33e6-4e0c-81a8-92b0f948e362",
+  "uploadedAt": "2025-09-11T06:17:17.236Z",
+  "headers": [
+    "Timestamp",
+    "Date  ",
+    "Kpi Value",
+    "Target Value",
+    "Root Cause 1",
+    "Time",
+    "Root Cause 2",
+    "Time",
+    "Root Cause 2"
+    
+  ],
+  "rows": [
+    [
+      "11:46 am",
+      "2025-09-11",
+      "24",
+      "29000",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ]
+}
